@@ -10,7 +10,10 @@ Deze site heb ik getest en dit waren de scores. Deze site heb ik ooit gemaakt vo
 **Accessibility**
 ![](https://github.com/nadirelm/all-human-wcag-audit/blob/main/Screenshot%202023-11-07%20at%2010.44.14.png?raw=true)
 **Contrast**
+
 Hier geeft lighthouse aan dat er niet genoeg contrast zit tussen de tekst en achtergrond. Met deze tool: https://dequeuniversity.com/rules/axe/4.7/color-contrast kan ik controleren of er voldoende contrast is.
+
 **Screenreader**
+
 Er is bij bepaalde afbeeldingen geen passende naam gegeven, waardoor mensen die screenreaders gebruiken het moeilijker krijgen om te weten wat er staat.
 
