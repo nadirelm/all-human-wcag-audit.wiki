@@ -5,5 +5,9 @@ Lighthouse is een tool waarmee je de kwaliteit van een webpagina kan meten. Ligh
 
 **broodjeszaakdepomp.nl**
 ![](https://github.com/nadirelm/all-human-wcag-audit/blob/main/Screenshot%202023-11-07%20at%2010.34.45.png?raw=true)
-Deze site heb ik getest en dit waren de scores.
+Deze site heb ik getest en dit waren de scores. Deze site heb ik ooit gemaakt voor een klant.
+
+**Accessibility**
+![](https://github.com/nadirelm/all-human-wcag-audit/blob/main/Screenshot%202023-11-07%20at%2010.44.14.png?raw=true)
+Hier geeft lighthouse aan dat er niet genoeg contrast zit tussen de tekst en achtergrond. Met deze tool: https://dequeuniversity.com/rules/axe/4.7/color-contrast kan ik controleren of er voldoende contrast is.
 
